@@ -1,7 +1,7 @@
 Equipment IP addresses
 ======================
-|IP             |Location   |Device        |
-----------------|-----------|--------------|
+|IP             |Location   |Device        |Notes             |
+----------------|-----------|--------------|------------------|
 |192.168.88.1   |Grain Mill |GRL Omni      |
 |192.168.88.2   |Grain Mill |Raven 3G modem|
 |192.168.88.4   |Grain Mill |Raspberry Pi  |
