@@ -18,4 +18,5 @@
    * Check power
    * Check network connection
 
+### Visit Logs
 * [[07/31/2014]] - Example
