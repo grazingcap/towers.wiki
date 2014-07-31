@@ -18,5 +18,10 @@
    * Check power (yes/no)
    * Check network connection (yes/no)
 
+## Data Download
+* Licor 7550 - press button, wait for LED and copy to field laptop
+* Campbell - (what is the procedure?)
+* COSMOS - turn off COSMOS, pull SD card, copy contents to field laptop
+
 ### Visit Logs
 * [[07/31/2014]] - Example
