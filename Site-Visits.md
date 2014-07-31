@@ -1,6 +1,6 @@
 ### Site visit log
 
-## Equipment Checks:
+## Equipment Checks
 * Charge Controller(s)
    * Charging?
 * Ethernet switch
