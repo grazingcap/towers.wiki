@@ -11,6 +11,12 @@
 * Campbell Logger
    * Check network/serial connection (yes/no)
    * Check power (yes/no)
+   * Check Values
+         *  CO2 ~ 500-600
+         *  H2O ~ 12-14
+         *  agc ~ < 70 (will be 100 after cleaning)
+         *  PPFD (PAR) ~ max up to 2000 or so
+         *  Check to make sure all other variables logging
 * Licor 7550
    * Check power (yes/no)
    * Check network connection (yes/no)
