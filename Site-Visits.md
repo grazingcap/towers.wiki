@@ -14,7 +14,7 @@
    * Check Values
          *  CO2 ~ 500-600
          *  H2O ~ 12-14
-         *  agc ~ < 70 (will be 100 after cleaning)
+         *  agc ~ < 70 
          *  PPFD (PAR) ~ max up to 2000 or so
          *  Check to make sure all other variables logging
 * Licor 7550
