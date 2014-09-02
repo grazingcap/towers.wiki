@@ -1,5 +1,7 @@
 ### Site visit log
-
+Date:
+Site name:
+Checked By:
 ## Equipment Checks
 * Charge Controller(s)
    * Charging? (yes/no)
