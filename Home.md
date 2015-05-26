@@ -7,6 +7,7 @@ Welcome to the towers wiki!
 * [[iGOS Temporary]] - Prof Jeff Basara's personal site placed on post-burned grassland
 
 Each site has the following:
+
 |Equipment | Vendor | Model | Connection |
 |----------|--------|-------|------------|
 | Phenocam | StarDot|       |ethernet  no logging, must have network connection  |
