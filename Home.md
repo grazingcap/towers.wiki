@@ -8,7 +8,7 @@ Welcome to the towers wiki!
 
 Each site has the following:
 
-|Equipment | Vendor | Model | Connection |
+|Name | Vendor | Model | Connection |
 |----------|--------|-------|------------|
 | Phenocam | StarDot|       |ethernet  no logging, must have network connection  |
 | Data Logger| Campbell Scientific| two models CR5000 or CR3000 | CR5000 - serial to ethernet adapter CR3000 Ethernet logs to compact flash card|
