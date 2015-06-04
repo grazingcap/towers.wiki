@@ -62,7 +62,7 @@
            * Maximum throughput : 5000 measurements per second.
            * High speed environmental applications.
 
-      * ### CR 3000 : 
+     * ### CR 3000 : 
            * Integrated Keyboard can manually initiate transfers/ view data on site
            * TCP/IP, email, FTP, Web Server Communication Support.
            * Programmable with LoggerNet, PC400 / Short Cut.
