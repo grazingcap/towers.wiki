@@ -1,6 +1,6 @@
-# Sensors Wiki # 
+# Sensors Wiki 
 
-## PhenoCam ## vendor : stardot
+## PhenoCam vendor : stardot
 
 * tower based camera.
 * Phenology Cameras. 
