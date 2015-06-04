@@ -13,4 +13,4 @@ Each site has the following:
 | Phenocam | StarDot|       |ethernet  no logging, must have network connection  |
 | Data Logger| Campbell Scientific| two models CR5000 or CR3000 | CR5000 - serial to ethernet adapter CR3000 Ethernet logs to compact flash card|
 | CO2 and CH4 | Li-Cor | 7500 and 7550 logger| ethernet logs to USB stick|
-| Cosmic ray soil moisutre| Hydrainova| | loggs to SD card and serial to ethernet adapter|
+| Cosmic ray soil moisutre| Hydroinnova| | loggs to SD card and serial to ethernet adapter|
