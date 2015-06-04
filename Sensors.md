@@ -7,6 +7,8 @@
 * Phenology Cameras. 
 * data : Pictures taken at given times of a day.
 * connectivity : ?.
+
+***
   
 ## Cosmic ray soil moisture (COSMOS)
 ### vendor : hydroinnova
@@ -17,3 +19,25 @@
 * number of neutrons is inversely related to soil moisture
 * Article : [US NEWS - Cosmic rays detect soil moisture](http://www.usnews.com/science/articles/2010/11/16/cosmic-rays-detect-soil-moisture)
 * data retrieval : Currently Using Removable SD card.
+
+***
+
+## CO2 and CH4 Sensor ( Li-Cor 7500 and 7550 logger)
+### vendor : Li-Cor
+
+* Measure CO2, H20 and CH4 Fluxes.
+* Using advanced eddy covariance system (Using Li-Cor Instruments 7500, 7550 logger, 7700 (Methane measurements?))
+* LI-7500 -> CO2/H20 Analyzer
+[Manual For Li-Cor 7500](ftp://ftp.licor.com/perm/env/LI-7500/Manual/LI-7500Manual_V4.pdf)
+* LI-7700 -> CH4 Analyzer.
+     * Measures Methane Density
+* LI-7550 -> Analyzer interface unit
+     * Used to integrate LI-7500 and LI-7700
+     * Has some storage capability (4/16 GB?)
+* Data Logged : CO2, CH4, H20 density data.
+                wind speed, direction and temperature data (?).
+* The GHG eddy covariance data files :
+     * above data + project and site data (meta)
+     * also may include biomet data.
+* Current Data retrieval Method :
+     * Data retrieved from 7550 at field.
