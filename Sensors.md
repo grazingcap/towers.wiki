@@ -8,7 +8,7 @@
 * data : Pictures taken at given times of a day.
 * connectivity : ?.
   
-## Cosmic ray soil moisturizier (COSMOS)
+## Cosmic ray soil moisture (COSMOS)
 ### vendor : hydroinnova
 
 * Cosmic ray moisture probe.
