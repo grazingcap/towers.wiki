@@ -41,10 +41,14 @@
      * also may include biomet data.
 * Current Data retrieval Method :
      * Data retrieved from 7550 at field.
+
 ***
+
 ## Data Logger
 ### Vendor : Campbell Scientific
+
 ***
+
 * ###Data Logger : 
      * Heart of a data acquisition system.
      * Measures Sensors at a specific scan rate.
@@ -64,4 +68,5 @@
            * Collects and Stores data.
            * "Can control the peripherals as the brain of the system." 
            * Can handle extended eddy-covariance systems.  
+
 ***
